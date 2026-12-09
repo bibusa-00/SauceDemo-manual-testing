@@ -1,5 +1,3 @@
-# SauceDemo-manual-testing
-SkillMe QA Internship Week 1 - Test planning and manual testing of SauceDemo
 # SauceDemo Manual Testing – SkillMe QA Internship
 
 ## Project Overview
